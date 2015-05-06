@@ -9,11 +9,11 @@
 3. [Ergebnisse ausgeben](#out)
 
 
-<a name="config">##Einlesen der Konfiguration</a>
+##Einlesen der Konfiguration<a name="config"></a>
 
 
-<a name="opt">##Optimierung</a>
+##Optimierung<a name="opt"></a>
 
 
-<a name="out">##Ausgabe der Ergebnisse</a>
+##Ausgabe der Ergebnisse<a name="out"></a>
 	

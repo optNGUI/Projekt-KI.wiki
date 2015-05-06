@@ -16,7 +16,7 @@
 
 ##Optimierung<a name="opt"></a>
 
-Selber arbeiten :'(
+Selber arbeiten :disappointed_relieved:
 * Schnittstelle für Algorithmen definieren 
     * Erweiterbarkeit
 * Fertige Algorithmen einbinden

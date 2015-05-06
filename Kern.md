@@ -33,3 +33,8 @@ Selber arbeiten :disappointed_relieved:
 * Anbindung an GUI
 
 ## Projektplan <a name="plan"></a>
+* 06.05. - Bestehende Software sichten, Projektplan erstellen
+* 13.05. - Bestehende Software des vorherigen Bachelorprojekts sichten, Schnittstelle an CommandLine/GUI entwerfen, ConfigParser verwenden
+* 20.05. - Schnittstelle an GUI implementieren, Interfaces für Funktionalitäten definieren
+* 27.05. - Anbindung an Netz, einen einfachen Algorithmus einbinden, testen
+* Weitergucken.

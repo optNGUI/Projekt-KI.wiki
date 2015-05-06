@@ -1,6 +1,9 @@
 #Kern
 
-## 
+* [Features](#features)
+* [Projektplan](#plan)
+
+##Features <a name="features"></a>
 1. [Config einlesen](#config)
 2. [Optimierung starten](#opt)
     1. Genesis starten
@@ -9,12 +12,12 @@
 3. [Ergebnisse ausgeben](#out)
 
 
-##Einlesen der Konfiguration<a name="config"></a>
+###Einlesen der Konfiguration<a name="config"></a>
 
 * [Modul zum Einlesen einer Konfigurationsdatei](https://docs.python.org/3/library/configparser.html)
 * Anbindung an GUI
 
-##Optimierung<a name="opt"></a>
+###Optimierung<a name="opt"></a>
 
 Selber arbeiten :disappointed_relieved:
 * Schnittstelle für Algorithmen definieren 
@@ -24,7 +27,9 @@ Selber arbeiten :disappointed_relieved:
 * Fitness bestimmen
     * Anbindung an GUI
 
-##Ausgabe der Ergebnisse<a name="out"></a>
+###Ausgabe der Ergebnisse<a name="out"></a>
 
 * stdout oder txt, mal sehen wie wir lustig sind oder was die config vorschlägt
 * Anbindung an GUI
+
+## Projektplan <a name="plan"></a>

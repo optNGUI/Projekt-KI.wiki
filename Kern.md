@@ -11,10 +11,20 @@
 
 ##Einlesen der Konfiguration<a name="config"></a>
 
-[Modul zum Einlesen einer Konfigurationsdatei](https://docs.python.org/3/library/configparser.html)
+* [Modul zum Einlesen einer Konfigurationsdatei](https://docs.python.org/3/library/configparser.html)
+* Anbindung an GUI
 
 ##Optimierung<a name="opt"></a>
 
+Selber arbeiten :'(
+* Schnittstelle für Algorithmen definieren 
+    * Erweiterbarkeit
+* Fertige Algorithmen einbinden
+* Neue Algorithmen implementieren
+* Fitness bestimmen
+    * Anbindung an GUI
 
 ##Ausgabe der Ergebnisse<a name="out"></a>
-	
+
+* stdout oder txt, mal sehen wie wir lustig sind oder was die config vorschlägt
+* Anbindung an GUI

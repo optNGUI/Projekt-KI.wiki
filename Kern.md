@@ -45,6 +45,6 @@ Selber arbeiten :disappointed_relieved:
     * Weitere Algorithmen
     * Veränderungen an Schnittstellen nötig?
     * Evaluation
-* 14.06. - Fertig sein?
+* 17.06. - Fertig sein?
 
 * 14.07. - Präsentation

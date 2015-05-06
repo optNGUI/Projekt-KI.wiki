@@ -41,7 +41,10 @@ Selber arbeiten :disappointed_relieved:
 * 13.05. - Bestehende Software des vorherigen Bachelorprojekts sichten, Schnittstelle an CommandLine/GUI entwerfen, ConfigParser verwenden
 * 20.05. - Schnittstelle an GUI implementieren, Interfaces für Funktionalitäten definieren
 * 27.05. - Anbindung an Netz, einen einfachen Algorithmus einbinden, testen
-* Weitergucken.
+* Weitergucken, bisschen links und rechts.
+    * Weitere Algorithmen
+    * Veränderungen an Schnittstellen nötig?
+    * Evaluation
 
 * 14.06. - Fertig sein?
 

@@ -11,6 +11,7 @@
 
 ##Einlesen der Konfiguration<a name="config"></a>
 
+[Modul zum Einlesen einer Konfigurationsdatei](https://docs.python.org/3/library/configparser.html)
 
 ##Optimierung<a name="opt"></a>
 

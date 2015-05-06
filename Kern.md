@@ -2,6 +2,7 @@
 
 * [Features](#features)
 * [Projektplan](#plan)
+
 ***
 
 ##Features <a name="features"></a>
@@ -32,7 +33,9 @@ Selber arbeiten :disappointed_relieved:
 
 * stdout oder txt, mal sehen wie wir lustig sind oder was die config vorschlägt
 * Anbindung an GUI
+
 ***
+
 ## Projektplan <a name="plan"></a>
 * 06.05. - Bestehende Software sichten, Projektplan erstellen
 * 13.05. - Bestehende Software des vorherigen Bachelorprojekts sichten, Schnittstelle an CommandLine/GUI entwerfen, ConfigParser verwenden

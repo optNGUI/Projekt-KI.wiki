@@ -42,3 +42,7 @@ Selber arbeiten :disappointed_relieved:
 * 20.05. - Schnittstelle an GUI implementieren, Interfaces für Funktionalitäten definieren
 * 27.05. - Anbindung an Netz, einen einfachen Algorithmus einbinden, testen
 * Weitergucken.
+
+* 14.06. - Fertig sein?
+
+* 14.07. - Präsentation

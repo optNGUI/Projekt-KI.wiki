@@ -31,8 +31,8 @@ Selber arbeiten :disappointed_relieved:
 
 ###Ausgabe der Ergebnisse<a name="out"></a>
 
-* stdout oder txt, mal sehen wie wir lustig sind oder was die config vorschlägt
-* Anbindung an GUI
+* Ausgabe von Statusmeldungen, Zwischenergebnissen, Endergebnis über ein in der Config definierten Dateistream
+* GUI hört auf Dateistream
 
 ***
 

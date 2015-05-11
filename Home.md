@@ -5,6 +5,8 @@
 [GUI](GUI) - Chris, Szymon
 
 ## Struktur
+[Moritz]
+
 So. Ich bastel derzeit die grundsätzliche Struktur zusammen.
 Das ganze soll später so aussehen:
 Es gibt ein Verzeichnis (Package) opt_neuron, in dem die GUI, Core und eine run.py (welche eine Funktion run(args) enthält) liegen.

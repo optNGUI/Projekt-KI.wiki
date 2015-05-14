@@ -31,7 +31,7 @@ Selber arbeiten :disappointed_relieved:
 * Fertige Algorithmen einbinden
     * Diese wären lediglich Funktionsobjekte, welche als Übergabeparameter in die Algorithmen-Klasse übergeben werden
 * Neue Algorithmen implementieren
-   * Kern liest eigenständig Liste der vorhandenen Algorithmen und stellt diese für die GUI bereit
+   * Kern erstellt eigenständig Liste der vorhandenen Algorithmen und stellt diese für die GUI bereit
    * Diese Algorithmen können dann per Strings identifiziert werden; der Kern übersetzt diese Strings in die Algorithmen und kann sie aufrufen
 * Fitness bestimmen
     * Anbindung an GUI

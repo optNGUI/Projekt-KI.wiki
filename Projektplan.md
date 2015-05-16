@@ -23,12 +23,12 @@ Diese nachrichtenbasierte Kommunikation ermöglicht eine klare Trennung zwischen
 
 ## Terminplanung
 * 06.05.
-    * Bestehende Software sichten
-    * Projektplan erstellen
+    * Bestehende Software sichten :white_check_mark:
+    * Projektplan erstellen :white_check_mark:
 * 13.05.
-    * Schnittstelle an CommandLine/GUI entwerfen
+    * Schnittstelle an CommandLine/GUI entwerfen :white_check_mark:
         * Die Schnittstelle wird wie oben beschrieben über eine nachrichtenbasierte Kommunikation erfolgen
-    * ConfigParser verwenden
+    * ConfigParser verwenden :white_check_mark:
         * Ein ConfigParser wurde eingebunden, der ein einfaches Lesen und Schreiben von konfigurierbaren Parametern ermöglicht
 * 20.05.
     * Schnittstelle an GUI implementieren

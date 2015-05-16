@@ -20,7 +20,6 @@ Hier entsteht eine Liste von akzeptierten Messages und damit einhergehenden Feat
 
 ###Optimierung<a name="opt"></a>
 
-Selber arbeiten :disappointed_relieved:
 * Schnittstelle für Algorithmen definieren 
     * Erweiterbarkeit
     * Statusabfrage eines laufenden Algorithmus' (jeder Algorithmus ein Thread)

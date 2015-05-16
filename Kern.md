@@ -5,7 +5,7 @@
 ##Features <a name="features"></a>
 1. [Config einlesen](#config)
 2. [Optimierung starten](#opt)
-    1. Genesis starten
+    1. Genesis (oder anderes Netz) starten
     2. Analyse auswerten sobald Genesis abgeschlossen
     3. Nächste Iteration starten oder abbrechen
 3. [Ergebnisse ausgeben](#out)

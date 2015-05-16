@@ -1,4 +1,3 @@
-# Projektplan
 * [Zielsetzung](#zielsetzung)
 * [Architektur](#architektur)
 * [Terminplanung](#terminplanung)

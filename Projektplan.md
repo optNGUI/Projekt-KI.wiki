@@ -1,4 +1,7 @@
 # Projektplan
+* [Zielsetzung](#zielsetzung)
+* [Architektur](#architektur)
+* [Terminplanung](#terminplanung)
 
 ## Zielsetzung
 Ziel des Projektes ist ein in Python implementiertes Framework zur Optimierung der Parameter beliebiger neuronaler Netze.

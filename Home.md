@@ -1,4 +1,8 @@
 # Bachelor-Projekt: Optimierung biologisch-realistischer Neuronenmodelle
+
+## Struktur
+Für eine Beschreibung der übergeordneten Struktur des Projektes siehe [Projektplan](Projektplan) 
+
 ## Gruppe Kern:
 [Kern](Kern) - Moritz, Can, Julian
 ## Gruppe GUI:

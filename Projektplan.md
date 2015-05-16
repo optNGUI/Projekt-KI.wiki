@@ -34,6 +34,8 @@ Diese nachrichtenbasierte Kommunikation ermöglicht eine klare Trennung zwischen
         * Die Schnittstelle wird wie oben beschrieben über eine nachrichtenbasierte Kommunikation erfolgen
     * ConfigParser verwenden :white_check_mark:
         * Ein ConfigParser wurde eingebunden, der ein einfaches Lesen und Schreiben von konfigurierbaren Parametern ermöglicht
+    * Mockup für GUI entwerfen :white_check_mark: 
+    * Erste Elemente der GUI implementieren :white_check_mark: 
 * 20.05.
     * Schnittstelle an GUI implementieren
     * Verwendbare Nachrichten definieren

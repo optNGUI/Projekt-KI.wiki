@@ -5,6 +5,7 @@
 
 ## Zielsetzung
 Ziel des Projektes ist ein in Python implementiertes Framework zur Optimierung der Parameter beliebiger neuronaler Netze.
+
 Hierzu soll sowohl eine Kommandozeilenanwendung, als auch eine GUI für diese entstehen.
 Die Anwendung soll durch konfigurierbare Parameter selbstständig ein gegebenes neuronales Netz ausführen, die Ergebnisse mithilfe eines gegebenen Analysescripts analysieren, und mithilfe verschiedener Algorithmen die Parameter des Netzes hinsichtlich der vorherigen Analyse optimieren.
 

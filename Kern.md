@@ -30,9 +30,8 @@ Hier entsteht eine Liste von akzeptierten Messages und damit einhergehenden Feat
    * Kern erstellt eigenständig Liste der vorhandenen Algorithmen und stellt diese für die GUI bereit
    * Diese Algorithmen können dann per Strings identifiziert werden; der Kern übersetzt diese Strings in die Algorithmen und kann sie aufrufen
 * Fitness bestimmen
-    * Anbindung an GUI
+    * Anbindung an Benutzerschnittstelle
 
 ###Ausgabe der Ergebnisse<a name="out"></a>
 
-* Ausgabe von Statusmeldungen, Zwischenergebnissen, Endergebnis über ein in der Config definierten Dateistream
-* GUI hört auf Dateistream
+* Ausgabe von Statusmeldungen, Zwischenergebnissen, Endergebnis über Nachrichtenqueues

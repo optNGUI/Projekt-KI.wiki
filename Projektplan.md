@@ -22,8 +22,8 @@ Jeweils ein Nachrichtenqueue ermöglicht eine Kommunikation vom Kern zur Benutze
 Diese nachrichtenbasierte Kommunikation ermöglicht eine klare Trennung zwischen Kern und Benutzerschnittstelle, wodurch sowohl zur Laufzeit als auch bei der Entwicklung beide Komponenten weitestgehend voneinander getrennt betrachtet werden können, was ein einfaches Austauschen bzw. Abändern der Benutzerschnittstelle ohne Eingriff in den Kern ermöglicht.
 
 ## Terminplanung
-* 06.05. - Bestehende Software sichten, Projektplan erstellen (erledigt)
-* 13.05. - Schnittstelle an CommandLine/GUI entwerfen, ConfigParser verwenden (erledigt)
+* 06.05. - <span style="color:green">Bestehende Software sichten, Projektplan erstellen</span>
+* 13.05. - <span style="color:green">Schnittstelle an CommandLine/GUI entwerfen, ConfigParser verwenden</span>
     * Die Schnittstelle wird wie oben beschrieben über eine nachrichtenbasierte Kommunikation erfolgen
     * Ein ConfigParser wurde eingebunden, der ein einfaches Lesen und Schreiben von konfigurierbaren Parametern ermöglicht
 * 20.05. - Schnittstelle an GUI implementieren, Verwendbare Nachrichten definieren, Interfaces für Kernfunktionalitäten definieren

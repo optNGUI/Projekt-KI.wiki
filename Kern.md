@@ -1,8 +1,5 @@
 #Kern
 
-* [Features](#features)
-* [Projektplan](#plan)
-
 ***
 
 ##Features <a name="features"></a>

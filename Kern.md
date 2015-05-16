@@ -1,7 +1,3 @@
-#Kern
-
-***
-
 ##Features <a name="features"></a>
 1. [Config einlesen](#config)
 2. [Optimierung starten](#opt)

@@ -18,10 +18,10 @@
   - Frame für die ssh-Anmeldung
     - Eingabefenster Nutzername
     - Eingabefenster Passwort (zu verschleiern)
-    - Button zum anmelden
+    - Button zum anmelden         
 # 2. Anbindung an den Messagequeue
     - Buttons und Eingabefenster schicken (vorher zu definierende) Messages an den Queue
     - Messages vom Kern gehen in das Anzeigefenster
-    - Bei Bedarf Anpassung der Auftragstabelle (Status, Laufzeit, etc.)
+    - Bei Bedarf Anpassung der Auftragstabelle (Status, Laufzeit, etc.)          
 # 3. Verschönerung (falls noch Zeit übrig)
     - Buttons, Hintergrund, Schriftart, etc.

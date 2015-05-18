@@ -20,8 +20,8 @@
     - Eingabefenster Passwort (zu verschleiern)
     - Button zum anmelden
 # 2. Anbindung an den Messagequeue
-  - Buttons und Eingabefenster schicken (vorher zu definierende) Messages an den Queue
-  - Messages vom Kern gehen in das Anzeigefenster
-  - Bei Bedarf Anpassung der Auftragstabelle (Status, Laufzeit, etc.)
+    - Buttons und Eingabefenster schicken (vorher zu definierende) Messages an den Queue
+    - Messages vom Kern gehen in das Anzeigefenster
+    - Bei Bedarf Anpassung der Auftragstabelle (Status, Laufzeit, etc.)
 # 3. Verschönerung (falls noch Zeit übrig)
-  - Buttons, Hintergrund, Schriftart, etc.
+    - Buttons, Hintergrund, Schriftart, etc.

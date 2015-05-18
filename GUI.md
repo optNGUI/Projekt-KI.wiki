@@ -1,4 +1,4 @@
-## 1. Aufbau der Frames
+1. Aufbau der Frames
   - MainFrame: 
     - Eingabefenster für Startsequenz
     - Button zur Auswahl des Algorithmus -> öffnet neuen addAlgo Frame
@@ -19,9 +19,9 @@
     - Eingabefenster Nutzername
     - Eingabefenster Passwort (zu verschleiern)
     - Button zum anmelden         
-## 2. Anbindung an den Messagequeue
+2. Anbindung an den Messagequeue
     - Buttons und Eingabefenster schicken (vorher zu definierende) Messages an den Queue
     - Messages vom Kern gehen in das Anzeigefenster
     - Bei Bedarf Anpassung der Auftragstabelle (Status, Laufzeit, etc.)          
-## 3. Verschönerung (falls noch Zeit übrig)
+3. Verschönerung (falls noch Zeit übrig)
     - Buttons, Hintergrund, Schriftart, etc.

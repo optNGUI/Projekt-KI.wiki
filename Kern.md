@@ -8,6 +8,11 @@
 
 Hier entsteht eine Liste von akzeptierten Messages und damit einhergehenden Features des Kerns.
 
+
+###Messages
+Messages sind vom Typ util.Message. Nur solche können durch die MessageQueue geschickt werden. Jede Message hat einen Typ (msg.type), eine Priorität (msg.priority), und einen Inhalt (msg.content). Der Inhalt muss immer ein String sein, ansonsten wird ein TypeError verursacht. Messages können verglichen werden: Sie sind genau dann gleich ('=='), wenn sowohl ihr Inhalt als auch ihre Priorität identisch sind.
+Der Kern empfängt nun alle Messages, die in seine Queue geschickt werden. Alle CommandMessages parst er nun, indem er nach dem Inhalt unterscheidet: Der Inhalt kann aus mehreren Worten bestehen, die durch Leerzeichen getrennt sind, z.B. 'get hello_world'. Dies würde den Kern dazu veranlassen, eine Hello World-Message zu senden.
+
 ###Einlesen der Konfiguration<a name="config"></a>
 
 * [Modul zum Einlesen einer Konfigurationsdatei](https://docs.python.org/3/library/configparser.html)

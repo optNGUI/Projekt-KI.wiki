@@ -16,3 +16,7 @@ Wie heute besprochen steht nun die Struktur. Kurze Zusammenfassung der besproche
 Einstieg in das Programm ist eine run.py im opt_neuron-Package. Diese nimmt die Kommandozeilenparameter auf und verarbeitet diese. In Abhängigkeit der Parameter wird zunächst die Config eingelesen, falls eine als Parameter spezifiziert wurde (sonst werden Standardwerte gesetzt). Daraufhin wird der Kern initialisiert, der nun auf Eingaben wartet. Falls ein interaktives Interface (sei es GUI oder CLI) angefordert wurde, werden die In-Queue und Out-Queue des Kerns mit dem interaktiven Interface verbunden, durch welches nun Befehle an den Kern gegeben und Meldungen des Kernes empfangen werden können.
 
 Die Messages macht Julian.
+Die Messages hat Julian mittlerweile gemacht :smile: :+1:
+
+klappt.
+lääääääuft bei Moritz.

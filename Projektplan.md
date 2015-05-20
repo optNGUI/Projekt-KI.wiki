@@ -36,8 +36,8 @@ Diese nachrichtenbasierte Kommunikation ermöglicht eine klare Trennung zwischen
     * Mockup für GUI entwerfen :white_check_mark: 
     * Erste Elemente der GUI implementieren :white_check_mark: 
 * 20.05.
-    * Schnittstelle an GUI implementieren
-    * Verwendbare Nachrichten definieren
+    * Schnittstelle an GUI implementieren :white_check_mark: 
+    * Verwendbare Nachrichten definieren :white_check_mark: 
     * Interfaces für Kernfunktionalitäten definieren
 * 27.05.
     * Anbindung an Netz

@@ -20,3 +20,16 @@ Die Messages hat Julian mittlerweile gemacht :smile: :+1:
 
 klappt.
 lääääääuft bei Moritz.
+
+## Windows
+Hab gerade geschaut was man braucht um Gtk3-Applikationen unter Windows laufen zu lassen.
+Wie sich herausstellt, nicht viel:
+
+* [Python3] *(duh)*
+* [PyGObject for Windows]
+
+Das scheint soweit OK zu funktionieren. Ob wir das Projekt noch extra als stand-alone für Windows packen, ist eine andere Frage. _--polemon_
+
+
+  [Python3]: https://www.python.org/downloads/
+  [PyGObject for Windows]: http://sourceforge.net/projects/pygobjectwin32/

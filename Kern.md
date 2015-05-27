@@ -36,3 +36,7 @@ Der Kern empfängt nun alle Messages, die in seine Queue geschickt werden. Alle 
 ###Ausgabe der Ergebnisse<a name="out"></a>
 
 * Ausgabe von Statusmeldungen, Zwischenergebnissen, Endergebnis über Nachrichtenqueues
+
+
+###SSH-Schnittstelle:
+Siehe net.py. Verwende ssh-keygen

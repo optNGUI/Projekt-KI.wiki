@@ -39,7 +39,7 @@ Das scheint soweit OK zu funktionieren. Ob wir das Projekt noch extra als stand-
 ## SSH
 Um sich von außen (Privatrechner) auf den das Netzwerk ausführenden Rechner zu tunneln sind folgende Befehle notwendig:
 
-* Auf dem Rechner im Labor: ssh -NL 5000:141.83.85.6:22 localhost
-* Auf dem Rechner im Labor: ssh -NR 19999:localhost:5000 <Matrikelnummer>@ssh-gate.uni-luebeck.de
-* Auf dem Privatrechner: ssh -NL 22:localhost:19999 <Matrikelnummer>@ssh-gate.uni-luebeck.de
-* Auf dem Privatrechner (bzw. in python): ssh bachelor1@localhost
+* Auf dem Rechner im Labor: ssh -NL 5000:141.83.85.6:22 localhost &
+* Auf dem Rechner im Labor: ssh -NR 19999:localhost:5000 \<Matrikelnummer\>@ssh-gate.uni-luebeck.de &
+* Auf dem Privatrechner: ssh -NL 22:localhost:19999 \<Matrikelnummer\>@ssh-gate.uni-luebeck.de &
+* Auf dem Privatrechner (bzw. in python): ssh bachelor1@localhost &

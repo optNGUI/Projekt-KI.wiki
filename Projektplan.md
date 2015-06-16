@@ -41,7 +41,7 @@ Diese nachrichtenbasierte Kommunikation ermöglicht eine klare Trennung zwischen
     * Interfaces für Kernfunktionalitäten definieren
     * 2 von 3 Häckchen setzen :white_check_mark: 
 * 27.05.
-    * Anbindung an Netz
+    * Anbindung an Netz :white_check_mark: 
     * einen einfachen Algorithmus einbinden
     * Testen
 * 03.06.

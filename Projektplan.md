@@ -38,8 +38,7 @@ Diese nachrichtenbasierte Kommunikation ermöglicht eine klare Trennung zwischen
 * 20.05.
     * Schnittstelle an GUI implementieren :white_check_mark: 
     * Verwendbare Nachrichten definieren :white_check_mark: 
-    * Interfaces für Kernfunktionalitäten definieren
-    * 2 von 3 Häckchen setzen :white_check_mark: 
+    * Interfaces für Kernfunktionalitäten definieren :white_check_mark: 
 * 27.05.
     * Anbindung an Netz :white_check_mark: 
     * einen einfachen Algorithmus einbinden

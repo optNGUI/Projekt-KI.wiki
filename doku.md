@@ -1,4 +1,4 @@
-Die in diesem Bachelorprojekt entstandene Software dient der Optimierung beliebiger neuronaler Netze durch verschiedene Optimierungsalgorithmen. Entsprechende implementierte Algorithmen rufen hierbei via SSH mehrfach ein bestehendes neuronales Netz auf und analysieren die Ergebnisse für bestimmte Parameter, die es zu optimieren gilt.
+Die in diesem Bachelorprojekt entstandene Software dient der Optimierung beliebiger neuronaler Netze durch verschiedene Optimierungsalgorithmen. Entsprechende [implementierte Algorithmen](#erweiterung) rufen hierbei via SSH mehrfach ein bestehendes neuronales Netz auf und analysieren die Ergebnisse für bestimmte Parameter, die es zu optimieren gilt.
 Die Software kann sowohl als [Kommandozeilenanwendung](#cli) als auch durch eine [grafische Oberfläche](#gui) verwendet werden.
 
 ## CLI
@@ -26,5 +26,9 @@ set config SSH net \<Befehl\>                   | Setzt den Befehl zur Ausführu
 set config SSH analysis \<Befehl\>              | Setzt den Befehl zur Ausführung der Analyse                          |
 
 
-## gui
+## GUI
 
+## Erweiterung
+
+Weitere Algorithmen können einfach eingebunden werden, indem sie in der Datei opt_neuron/core/algorithms.py mit der Annotation @__add_alg als Funktionen definiert werden.
+Die Fitness einer bestimmten Instanz von Parameterkombinationen für das Netz sollte hierbei durch self.fitness(*params) ermittelt werden.

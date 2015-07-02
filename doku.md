@@ -4,9 +4,9 @@ Die Software kann sowohl als [Kommandozeilenanwendung](#CLI) als auch durch eine
 # CLI
 Von der Kommandozeile aus aufgerufen können folgende Befehle ausgeführt werden:
 
-Befehl               | Auswirkung                                                                            |
----------------------|---------------------------------------------------------------------------------------|
-get algorithms       | liefert eine Liste von implementierten Algorithmen                                    |
+Befehl                                 |Auswirkung                                                           |
+---------------------------------------|---------------------------------------------------------------------|
+get algorithms                         | liefert eine Liste von implementierten Algorithmen                  |
 get algorithms <name>| liefert die möglichen Parameter für den angegebenen Algorithmus                       |
 get config            | liefert ein ConfigParser-Objekt, das die aktuell geladene Konfigurationsdatei enthält|
 get config <section>  | liefert alle Optionen unter der gegebenen Sektion                                    |

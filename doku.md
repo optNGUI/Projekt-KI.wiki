@@ -2,7 +2,7 @@ Die in diesem Bachelorprojekt entstandene Software dient der Optimierung beliebi
 Die Software kann sowohl als [Kommandozeilenanwendung](#cli) als auch durch eine [grafische Oberfläche](#gui) verwendet werden.
 
 ## CLI
-Von der Kommandozeile aus aufgerufen können folgende Befehle ausgeführt werden:
+Von der Kommandozeile aus aufgerufen (`python3 ./main.py`) können folgende Befehle ausgeführt werden:
 
 Befehl                                 |Auswirkung                                                           |
 ---------------------------------------|---------------------------------------------------------------------|
@@ -26,6 +26,7 @@ Befehl                               |Auswirkung                                
 `set config SSH net <Befehl>`                   | Setzt den Befehl zur Ausführung des neuronalen Netzes                |
 `set config SSH analysis <Befehl>`              | Setzt den Befehl zur Ausführung der Analyse                          |
 
+Für weitere Hinweise zur Optimierung des speziellen vorhandenen neuronalen Netzes siehe [Weitere Hinweise](#weitere-hinweise)
 
 ## GUI
 
@@ -44,3 +45,24 @@ Eine einfache randomisierte Suche
 ### Erweiterung
 Weitere Algorithmen können einfach eingebunden werden, indem sie in der Datei `opt_neuron/core/algorithms.py` mit der Annotation `@__add_alg` als Funktionen definiert werden.
 Die Fitness einer bestimmten Instanz von Parameterkombinationen für das Netz sollte hierbei durch `self.fitness(*params)` ermittelt werden.
+
+### Weitere Hinweise
+Zur Optimierung des speziellen neuronalen Netzes, das uns gegeben war, muss der Rechenserver per SSH erreichbar sein. Soll dies von einem entfernten Rechner aus geschehen, müssen einige Tunnel aufgebaut werden:
+
+    Auf dem Rechner im ROB-Pool:
+        ssh -NL 5000:141.83.85.6:22 localhost
+        ssh -NR 19999:localhost:5000 <Matrikelnummer>@ssh-gate.uni-luebeck.de
+    Auf dem Privatrechner:
+        ssh -NL 22:localhost:19999 <Matrikelnummer>@ssh-gate.uni-luebeck.de
+
+Nun kann in der CLI oder GUI folgende Konfiguration vorgenommen werden:
+
+    set config SSH host "bachelor1@localhost"
+    set config SSH net "cd ~/acnet2 && genesis acnet2.h"
+    set config SSH analysis "cd ~/acnet2 && python ./analysis.py"
+    save config
+    set password
+
+Anschließend wird eine Optimierung gestartet (in diesem Fall eine random_search über 4 Netzparameter)
+
+    start random_search 4 

@@ -41,12 +41,12 @@ Diese nachrichtenbasierte Kommunikation ermöglicht eine klare Trennung zwischen
     * Interfaces für Kernfunktionalitäten definieren :white_check_mark: 
 * 27.05.
     * Anbindung an Netz :white_check_mark: 
-    * einen einfachen Algorithmus einbinden
-    * Testen
+    * einen einfachen Algorithmus einbinden :white_check_mark:
+    * Testen :white_check_mark:
 * 03.06.
-    * Weitere Algorithmen einbinden
-    * Schnittstellen auf nötige Veränderungen überprüfen
-    * Evaluation des Frameworks
+    * Weitere Algorithmen einbinden :white_check_mark:
+    * Schnittstellen auf nötige Veränderungen überprüfen :white_check_mark:
+    * Evaluation des Frameworks :white_check_mark:
 * 17.06.
     * Projektabschluss
 * 14.07.

@@ -31,9 +31,13 @@ set config SSH analysis \<Befehl\>              | Setzt den Befehl zur Ausführu
 ## Implementierte Algorithmen
 
 ### simple_genetic
+_i_length, p_count = 100, generations = 100, i_min = 0, i_max = 100_
+
 Ein einfacher genetischer Algorithmus, basierend auf [diesem Beispiel](http://lethain.com/genetic-algorithms-cool-name-damn-simple/)
 
 ### random_search
+_i_length, step_size=5, steps=100, i_min=0, i_max=100_
+
 Eine einfache randomisierte Suche
 
 ### Erweiterung

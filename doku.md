@@ -9,7 +9,7 @@ Befehl                                 |Auswirkung                              
 `help`                                  | Liefert eine Liste möglicher Befehle, ähnlich dieser Tabelle
 `get algorithms`                         | liefert eine Liste von [implementierten Algorithmen](#implementierte-algorithmen)                  |
 `get algorithms <name>`| liefert die möglichen Parameter für den angegebenen Algorithmus                       |
-`get config`           | liefert ein ConfigParser-Objekt, das die aktuell geladene Konfigurationsdatei enthält|
+`get config`           | liefert alle in der Konfigurationsdatei vorhandenen Sektionen|
 `get config <section>`  | liefert alle Optionen unter der gegebenen Sektion                                    |
 `get config <section> <option>`  | liefert den Wert der angegebenen Option                                     |
 `set config <section> <option> <value>` | Setzt die angegebene Option auf den angegebenen Wert                 |

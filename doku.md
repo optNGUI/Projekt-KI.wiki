@@ -28,7 +28,14 @@ set config SSH analysis \<Befehl\>              | Setzt den Befehl zur Ausführu
 
 ## GUI
 
-## Erweiterung
+## Implementierte Algorithmen
 
+### simple_genetic
+Ein einfacher genetischer Algorithmus, basierend auf [diesem Beispiel](http://lethain.com/genetic-algorithms-cool-name-damn-simple/)
+
+### random_search
+Eine einfache randomisierte Suche
+
+### Erweiterung
 Weitere Algorithmen können einfach eingebunden werden, indem sie in der Datei opt_neuron/core/algorithms.py mit der Annotation @__add_alg als Funktionen definiert werden.
 Die Fitness einer bestimmten Instanz von Parameterkombinationen für das Netz sollte hierbei durch self.fitness(*params) ermittelt werden.

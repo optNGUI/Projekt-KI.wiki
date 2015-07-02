@@ -1,4 +1,4 @@
-Die in diesem Bachelorprojekt entstandene Software dient der Optimierung beliebiger neuronaler Netze durch verschiedene Optimierungsalgorithmen. Entsprechende [implementierte Algorithmen](#erweiterung) rufen hierbei via SSH mehrfach ein bestehendes neuronales Netz auf und analysieren die Ergebnisse für bestimmte Parameter, die es zu optimieren gilt.
+Die in diesem Bachelorprojekt entstandene Software dient der Optimierung beliebiger neuronaler Netze durch verschiedene Optimierungsalgorithmen. Entsprechende [implementierte Algorithmen](#implementierte-algorithmen) rufen hierbei via SSH mehrfach ein bestehendes neuronales Netz auf und analysieren die Ergebnisse für bestimmte Parameter, die es zu optimieren gilt.
 Die Software kann sowohl als [Kommandozeilenanwendung](#cli) als auch durch eine [grafische Oberfläche](#gui) verwendet werden.
 
 ## CLI
@@ -7,7 +7,7 @@ Von der Kommandozeile aus aufgerufen können folgende Befehle ausgeführt werden
 Befehl                                 |Auswirkung                                                           |
 ---------------------------------------|---------------------------------------------------------------------|
 `help`                                  | Liefert eine Liste möglicher Befehle, ähnlich dieser Tabelle
-`get algorithms`                         | liefert eine Liste von implementierten Algorithmen                  |
+`get algorithms`                         | liefert eine Liste von [implementierten Algorithmen](#implementierte-algorithmen)                  |
 `get algorithms \<name\>`| liefert die möglichen Parameter für den angegebenen Algorithmus                       |
 `get config`           | liefert ein ConfigParser-Objekt, das die aktuell geladene Konfigurationsdatei enthält|
 `get config \<section\>`  | liefert alle Optionen unter der gegebenen Sektion                                    |

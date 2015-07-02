@@ -46,7 +46,7 @@ Eine einfache randomisierte Suche
 Weitere Algorithmen können einfach eingebunden werden, indem sie in der Datei `opt_neuron/core/algorithms.py` mit der Annotation `@__add_alg` als Funktionen definiert werden.
 Die Fitness einer bestimmten Instanz von Parameterkombinationen für das Netz sollte hierbei durch `self.fitness(*params)` ermittelt werden.
 
-### Weitere Hinweise
+## Weitere Hinweise
 Zur Optimierung des speziellen neuronalen Netzes, das uns gegeben war, muss der Rechenserver per SSH erreichbar sein. Soll dies von einem entfernten Rechner aus geschehen, müssen einige Tunnel aufgebaut werden:
 
     Auf dem Rechner im ROB-Pool:

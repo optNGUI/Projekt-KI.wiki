@@ -16,4 +16,11 @@ set password | Öffnet eine Passworteingabe zur Eingabe des Passworts der SSH-Ve
 save config | Speichert die Änderungen in der Konfigurationsdatei                                            |
 start \<algorithm\> \<params...\> | Startet einen Optimierungsalgorithmus mit den gegebenen Parametern           |
 
-Bevor eine Optimierung gestartet wird sollte mittels "set password" sowie durch Setzen der Optionen "set config SSH host", "set config SSH net" und "set config SSH analysis" das SSH-Passwort, die Serveradresse, der Befehl zum Ausführen des Netzes und der Befehl zum Ausführen der Analyse angegeben werden.
+Bevor eine Optimierung gestartet wird sollten folgende Befehle aufgerufen werden:
+| Befehl                              | Auswirkung                                                           |
+|-------------------------------------|----------------------------------------------------------------------|
+|set password                         | Setzt das SSH Passwort                                              | 
+|set config SSH host <Befehl>         | Setzt die Serveradresse                                              |
+|set config SSH net                   | Setzt den Befehl zur Ausführung des neuronalen Netzes                |
+|set config SSH analysis              | Setzt den Befehl zur Ausführung der Analyse                          |
+

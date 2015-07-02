@@ -1,5 +1,5 @@
 Die in diesem Bachelorprojekt entstandene Software dient der Optimierung beliebiger neuronaler Netze durch verschiedene Optimierungsalgorithmen. Entsprechende implementierte Algorithmen rufen hierbei via SSH mehrfach ein bestehendes neuronales Netz auf und analysieren die Ergebnisse für bestimmte Parameter, die es zu optimieren gilt.
-Die Software kann sowohl als [Kommandozeilenanwendung](#CLI) als auch durch eine [grafische Oberfläche](#GUI) verwendet werden.
+Die Software kann sowohl als [Kommandozeilenanwendung](#cli) als auch durch eine [grafische Oberfläche](#gui) verwendet werden.
 
 ## CLI
 Von der Kommandozeile aus aufgerufen können folgende Befehle ausgeführt werden:

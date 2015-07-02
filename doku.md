@@ -58,7 +58,7 @@ Zur Optimierung des speziellen neuronalen Netzes, das uns gegeben war, muss der 
 Nun kann in der CLI oder GUI folgende Konfiguration vorgenommen werden:
 
     set config SSH host "bachelor1@localhost"
-    set config SSH net "cd ~/acnet2 && genesis acnet2.h"
+    set config SSH net "cd ~/acnet2 && genesis acnet2.g"
     set config SSH analysis "cd ~/acnet2 && python ./analysis.py"
     save config
     set password

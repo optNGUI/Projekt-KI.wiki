@@ -36,7 +36,7 @@ Befehl                               |Auswirkung                                
 Ein einfacher genetischer Algorithmus, basierend auf [diesem Beispiel](http://lethain.com/genetic-algorithms-cool-name-damn-simple/)
 
 ### random_search
-`random_search i_length, step_size=5, steps=100, i_min=0, i_max=100`
+`random_search i_length step_size=5 steps=100 i_min=0 i_max=100`
 
 Eine einfache randomisierte Suche
 

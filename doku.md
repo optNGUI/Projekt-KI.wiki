@@ -8,23 +8,23 @@ Befehl                                 |Auswirkung                              
 ---------------------------------------|---------------------------------------------------------------------|
 `help`                                  | Liefert eine Liste möglicher Befehle, ähnlich dieser Tabelle
 `get algorithms`                         | liefert eine Liste von [implementierten Algorithmen](#implementierte-algorithmen)                  |
-`get algorithms \<name\>`| liefert die möglichen Parameter für den angegebenen Algorithmus                       |
+`get algorithms <name>`| liefert die möglichen Parameter für den angegebenen Algorithmus                       |
 `get config`           | liefert ein ConfigParser-Objekt, das die aktuell geladene Konfigurationsdatei enthält|
-`get config \<section\>`  | liefert alle Optionen unter der gegebenen Sektion                                    |
-`get config \<section\> \<option\>`  | liefert den Wert der angegebenen Option                                     |
-`set config \<section\> \<option\> \<value\>` | Setzt die angegebene Option auf den angegebenen Wert                 |
+`get config <section>`  | liefert alle Optionen unter der gegebenen Sektion                                    |
+`get config <section> <option>`  | liefert den Wert der angegebenen Option                                     |
+`set config <section> <option> <value>` | Setzt die angegebene Option auf den angegebenen Wert                 |
 `set password` | Öffnet eine Passworteingabe zur Eingabe des Passworts der SSH-Verbindung zum neuronalen Netz  |
 `save config` | Speichert die Änderungen in der Konfigurationsdatei                                            |
-`start \<algorithm\> \<params...\>` | Startet einen Optimierungsalgorithmus mit den gegebenen Parametern           |
+`start <algorithm> <params...>` | Startet einen Optimierungsalgorithmus mit den gegebenen Parametern           |
 
 Bevor eine Optimierung gestartet wird sollten folgende Befehle aufgerufen werden:
 
 Befehl                               |Auswirkung                                                            |
 -------------------------------------|----------------------------------------------------------------------|
 `set password`                         | Setzt das SSH Passwort                                               |
-`set config SSH host \<Befehl\>`         | Setzt die Serveradresse                                              |
-`set config SSH net \<Befehl\>`                   | Setzt den Befehl zur Ausführung des neuronalen Netzes                |
-`set config SSH analysis \<Befehl\>`              | Setzt den Befehl zur Ausführung der Analyse                          |
+`set config SSH host <Befehl>`         | Setzt die Serveradresse                                              |
+`set config SSH net <Befehl>`                   | Setzt den Befehl zur Ausführung des neuronalen Netzes                |
+`set config SSH analysis <Befehl>`              | Setzt den Befehl zur Ausführung der Analyse                          |
 
 
 ## GUI

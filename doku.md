@@ -19,7 +19,7 @@ start \<algorithm\> \<params...\> | Startet einen Optimierungsalgorithmus mit de
 Bevor eine Optimierung gestartet wird sollten folgende Befehle aufgerufen werden:
 | Befehl                              | Auswirkung                                                           |
 |-------------------------------------|----------------------------------------------------------------------|
-|set password                         | Setzt das SSH Passwort                                              | 
+|set password                         | Setzt das SSH Passwort                                               |
 |set config SSH host <Befehl>         | Setzt die Serveradresse                                              |
 |set config SSH net                   | Setzt den Befehl zur Ausführung des neuronalen Netzes                |
 |set config SSH analysis              | Setzt den Befehl zur Ausführung der Analyse                          |

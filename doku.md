@@ -26,3 +26,5 @@ set config SSH net \<Befehl\>                   | Setzt den Befehl zur Ausführu
 set config SSH analysis \<Befehl\>              | Setzt den Befehl zur Ausführung der Analyse                          |
 
 
+## gui
+

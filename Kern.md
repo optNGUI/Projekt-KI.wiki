@@ -39,4 +39,4 @@ Der Kern empfängt nun alle Messages, die in seine Queue geschickt werden. Alle 
 
 
 ###SSH-Schnittstelle:
-Siehe net.py. Verwende ssh-keygen
+Siehe net.py. Authentifizierung mittels Passwort und ssh-pass

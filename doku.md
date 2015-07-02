@@ -7,23 +7,23 @@ Von der Kommandozeile aus aufgerufen können folgende Befehle ausgeführt werden
 Befehl                                 |Auswirkung                                                           |
 ---------------------------------------|---------------------------------------------------------------------|
 `get algorithms`                         | liefert eine Liste von implementierten Algorithmen                  |
-get algorithms \<name\>| liefert die möglichen Parameter für den angegebenen Algorithmus                       |
-get config            | liefert ein ConfigParser-Objekt, das die aktuell geladene Konfigurationsdatei enthält|
-get config \<section\>  | liefert alle Optionen unter der gegebenen Sektion                                    |
-get config \<section\> \<option\>  | liefert den Wert der angegebenen Option                                     |
-set config \<section\> \<option\> \<value\> | Setzt die angegebene Option auf den angegebenen Wert                 |
-set password | Öffnet eine Passworteingabe zur Eingabe des Passworts der SSH-Verbindung zum neuronalen Netz  |
-save config | Speichert die Änderungen in der Konfigurationsdatei                                            |
-start \<algorithm\> \<params...\> | Startet einen Optimierungsalgorithmus mit den gegebenen Parametern           |
+`get algorithms \<name\>`| liefert die möglichen Parameter für den angegebenen Algorithmus                       |
+`get config`           | liefert ein ConfigParser-Objekt, das die aktuell geladene Konfigurationsdatei enthält|
+`get config \<section\>`  | liefert alle Optionen unter der gegebenen Sektion                                    |
+`get config \<section\> \<option\>`  | liefert den Wert der angegebenen Option                                     |
+`set config \<section\> \<option\> \<value\>` | Setzt die angegebene Option auf den angegebenen Wert                 |
+`set password` | Öffnet eine Passworteingabe zur Eingabe des Passworts der SSH-Verbindung zum neuronalen Netz  |
+`save config` | Speichert die Änderungen in der Konfigurationsdatei                                            |
+`start \<algorithm\> \<params...\>` | Startet einen Optimierungsalgorithmus mit den gegebenen Parametern           |
 
 Bevor eine Optimierung gestartet wird sollten folgende Befehle aufgerufen werden:
 
 Befehl                               |Auswirkung                                                            |
 -------------------------------------|----------------------------------------------------------------------|
-set password                         | Setzt das SSH Passwort                                               |
-set config SSH host \<Befehl\>         | Setzt die Serveradresse                                              |
-set config SSH net \<Befehl\>                   | Setzt den Befehl zur Ausführung des neuronalen Netzes                |
-set config SSH analysis \<Befehl\>              | Setzt den Befehl zur Ausführung der Analyse                          |
+`set password`                         | Setzt das SSH Passwort                                               |
+`set config SSH host \<Befehl\>`         | Setzt die Serveradresse                                              |
+`set config SSH net \<Befehl\>`                   | Setzt den Befehl zur Ausführung des neuronalen Netzes                |
+`set config SSH analysis \<Befehl\>`              | Setzt den Befehl zur Ausführung der Analyse                          |
 
 
 ## GUI
@@ -41,5 +41,5 @@ Ein einfacher genetischer Algorithmus, basierend auf [diesem Beispiel](http://le
 Eine einfache randomisierte Suche
 
 ### Erweiterung
-Weitere Algorithmen können einfach eingebunden werden, indem sie in der Datei opt_neuron/core/algorithms.py mit der Annotation @__add_alg als Funktionen definiert werden.
-Die Fitness einer bestimmten Instanz von Parameterkombinationen für das Netz sollte hierbei durch self.fitness(*params) ermittelt werden.
+Weitere Algorithmen können einfach eingebunden werden, indem sie in der Datei `opt_neuron/core/algorithms.py` mit der Annotation `@__add_alg` als Funktionen definiert werden.
+Die Fitness einer bestimmten Instanz von Parameterkombinationen für das Netz sollte hierbei durch `self.fitness(*params)` ermittelt werden.

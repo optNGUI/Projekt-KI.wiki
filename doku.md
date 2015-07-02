@@ -6,6 +6,7 @@ Von der Kommandozeile aus aufgerufen können folgende Befehle ausgeführt werden
 
 Befehl                                 |Auswirkung                                                           |
 ---------------------------------------|---------------------------------------------------------------------|
+`help`                                  | Liefert eine Liste möglicher Befehle, ähnlich dieser Tabelle
 `get algorithms`                         | liefert eine Liste von implementierten Algorithmen                  |
 `get algorithms \<name\>`| liefert die möglichen Parameter für den angegebenen Algorithmus                       |
 `get config`           | liefert ein ConfigParser-Objekt, das die aktuell geladene Konfigurationsdatei enthält|
